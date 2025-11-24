@@ -1,0 +1,18 @@
+﻿<Window x:Class="WpfApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Демонстрация потоков и синхронизации" Height="500" Width="600">
+    <StackPanel Margin="10">
+        <TextBlock Text="Задача 1: Синхронизация потоков" FontWeight="Bold" Margin="0,0,0,5"/>
+        <Button Name="BtnRace" Click="BtnRace_Click" Margin="0,0,0,5">Гонка данных</Button>
+        <Button Name="BtnSafeAdd" Click="BtnSafeAdd_Click" Margin="0,0,0,5">Безопасное добавление (lock)</Button>
+        <Button Name="BtnMonitorTimeout" Click="BtnMonitorTimeout_Click" Margin="0,0,0,10">Monitor с таймаутом</Button>
+
+        <TextBlock Text="Задача 2: Производитель-Потребитель" FontWeight="Bold" Margin="0,10,0,5"/>
+        <Button Name="BtnStartProdCons" Click="BtnStartProdCons_Click" Margin="0,0,0,10">Запустить Производителя и Потребителя</Button>
+
+        <Button Name="BtnClear" Click="BtnClear_Click" Margin="0,0,0,10">Очистить текст</Button>
+
+        <TextBox Name="TxtOutput" Height="300" AcceptsReturn="True" VerticalScrollBarVisibility="Auto"/>
+    </StackPanel>
+</Window>
